@@ -52,3 +52,5 @@ project-structure.txt
 # detector traces
 trace/
 !trace/.gitkeep
+# Internal chat documentation
+/docs/chat-handbook.md

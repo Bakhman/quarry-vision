@@ -132,10 +132,6 @@ src/main/resources/
   └─ logback.xml
 ```
 
-## Chat Handbook
-
-Для удобной работы с проектом см. [Chat Handbook](docs/chat-handbook.md).
-
 Быстрый самотест (2 мин)
 
 ### Переопределение параметров через JVM свойства
